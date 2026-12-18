@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="267" viewBox="0 0 1000 267" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="svgtitle svgdesc">
+<!-- Editable original vector artwork. No raster images, external fonts, JavaScript or CSS. SMIL animations are contained in this SVG. -->
+<title id="svgtitle">Achievements — certificação e reconhecimento</title>
+<desc id="svgdesc">Microsoft PL-300 Power BI Data Analyst Associate. Primeiro lugar no Ocean Hackathon Salvador 2026, equipe Oráqua. Finalista Ocean Hackathon Grand Finale em Brest, França. Formação em Business Intelligence.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0C111F"/><stop offset=".60" stop-color="#0B1220"/><stop offset="1" stop-color="#081522"/>
+  </linearGradient>
+  <radialGradient id="violetGlow" cx="8%" cy="3%" r="80%">
+    <stop offset="0" stop-color="#5B32B2" stop-opacity=".34"/><stop offset="1" stop-color="#5B32B2" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="cyanGlow" cx="100%" cy="100%" r="80%">
+    <stop offset="0" stop-color="#087C9C" stop-opacity=".22"/><stop offset="1" stop-color="#087C9C" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#9475F5"/><stop offset=".55" stop-color="#5269A8"/><stop offset="1" stop-color="#3CBACC"/>
+  </linearGradient>
+  <linearGradient id="nameGradient" x1="0" y1="0" x2="1" y2=".1">
+    <stop offset="0" stop-color="#F3EEFF"/><stop offset=".44" stop-color="#C3A7FF"/><stop offset="1" stop-color="#56D9EE"/>
+  </linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#141C30"/><stop offset="1" stop-color="#0E1827"/>
+  </linearGradient>
+  <linearGradient id="bar" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#1E1736"/><stop offset=".52" stop-color="#121B2D"/><stop offset="1" stop-color="#101F2B"/>
+  </linearGradient>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r=".7" fill="#9FB6DB" opacity=".11"/>
+  </pattern>
+
+</defs>
+<rect x="1" y="1" width="998" height="265" rx="16" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.35"/>
+<rect x="2" y="2" width="996" height="263" rx="15" fill="url(#violetGlow)" stroke="none" stroke-width="1"/>
+<rect x="2" y="2" width="996" height="263" rx="15" fill="url(#cyanGlow)" stroke="none" stroke-width="1"/>
+<rect x="2" y="2" width="996" height="263" rx="15" fill="url(#grid)" stroke="none" stroke-width="1"/>
+<rect x="16" y="14" width="968" height="48" rx="10" fill="url(#bar)" stroke="#394767" stroke-width="1"/>
+<rect x="17" y="21" width="3" height="34" rx="1.5" fill="#BBA0FF" stroke="none" stroke-width="1"/>
+<text x="34" y="44" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#73829D" text-anchor="start">03</text>
+<text x="66" y="44" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="700" fill="#64E6AE" text-anchor="start">ana@github:~$</text>
+<text x="211" y="44" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="400" fill="#F3F6FF" text-anchor="start">cat achievements.log</text>
+<rect x="425.6875" y="29" width="8" height="19" rx="1.6" fill="#BBA0FF" opacity=".9"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.48;0.5;0.98;1"/></rect>
+<circle cx="841.5344" cy="38" r="3" fill="#65E4F5" stroke="none" stroke-width="1"/>
+<text x="969" y="43" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#9BA8C1" text-anchor="end" letter-spacing="0.9">CERTIFICAÇÕES</text>
+<rect x="16" y="78" width="316" height="143" rx="12" fill="url(#card)" stroke="#32415A" stroke-width="1.2"/>
+<rect x="17" y="89" width="3" height="121" rx="1.5" fill="#BBA0FF" stroke="none" stroke-width="1"/>
+<g transform="translate(33 95) scale(0.87)"><rect x="4" y="4" width="36" height="28" rx="4" fill="none" stroke="#BBA0FF" stroke-width="2"/>
+<path d="M12 13h19M12 19h12M25 27l3 13 4-5 4 5 2-13" fill="none" stroke="#BBA0FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="31" cy="27" r="6" fill="#111A28" stroke="#BBA0FF" stroke-width="1.8"/></g>
+<text x="79" y="100" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#BBA0FF" text-anchor="start" letter-spacing="0.35">MICROSOFT CERTIFIED</text>
+<text x="79" y="130" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="29" font-weight="700" fill="#F3F6FF" text-anchor="start">PL-300</text>
+<line x1="32" y1="152" x2="316" y2="152" stroke="#32425E" stroke-width="1" stroke-linecap="round"/>
+<text x="33" y="179" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#D6DCEC" text-anchor="start">Power BI Data Analyst</text>
+<text x="33" y="202" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#9BA8C1" text-anchor="start">Associate</text>
+<rect x="342" y="78" width="316" height="143" rx="12" fill="url(#card)" stroke="#32415A" stroke-width="1.2"/>
+<rect x="343" y="89" width="3" height="121" rx="1.5" fill="#64E6AE" stroke="none" stroke-width="1"/>
+<g transform="translate(359 95) scale(0.87)"><path d="M11 4h22v10a11 11 0 0 1-22 0zM11 8H3v4c0 7 4 10 10 10M33 8h8v4c0 7-4 10-10 10M22 25v10M13 40h18M18 35h8" fill="none" stroke="#64E6AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="405" y="100" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#64E6AE" text-anchor="start" letter-spacing="0.35">OCEAN HACKATHON</text>
+<text x="405" y="130" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="29" font-weight="700" fill="#F3F6FF" text-anchor="start">1º lugar</text>
+<line x1="358" y1="152" x2="642" y2="152" stroke="#32425E" stroke-width="1" stroke-linecap="round"/>
+<text x="359" y="179" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#D6DCEC" text-anchor="start">Salvador · 2026</text>
+<text x="359" y="202" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#9BA8C1" text-anchor="start">Equipe Oráqua / Kirimurê</text>
+<rect x="668" y="78" width="316" height="143" rx="12" fill="url(#card)" stroke="#32415A" stroke-width="1.2"/>
+<rect x="669" y="89" width="3" height="121" rx="1.5" fill="#65E4F5" stroke="none" stroke-width="1"/>
+<g transform="translate(685 95) scale(0.87)"><circle cx="21" cy="21" r="19" fill="none" stroke="#65E4F5" stroke-width="2"/>
+<ellipse cx="21" cy="21" rx="8" ry="19" fill="none" stroke="#65E4F5" stroke-width="1.7"/>
+<path d="M2 21h38M6 11h30M6 31h30" fill="none" stroke="#65E4F5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="731" y="100" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#65E4F5" text-anchor="start" letter-spacing="0.35">OCEAN HACKATHON</text>
+<text x="731" y="130" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="29" font-weight="700" fill="#F3F6FF" text-anchor="start">Finalista</text>
+<line x1="684" y1="152" x2="968" y2="152" stroke="#32425E" stroke-width="1" stroke-linecap="round"/>
+<text x="685" y="179" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#D6DCEC" text-anchor="start">Brest · França · 2026</text>
+<text x="685" y="202" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#9BA8C1" text-anchor="start">Equipe Oráqua / Kirimurê</text>
+<text x="21" y="252" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#9BA8C1" text-anchor="start">FORMAÇÃO COMPLEMENTAR  /  BUSINESS INTELLIGENCE</text>
+</svg>

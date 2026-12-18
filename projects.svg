@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="824" viewBox="0 0 1000 824" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="svgtitle svgdesc">
+<!-- Editable original vector artwork. No raster images, external fonts, JavaScript or CSS. SMIL animations are contained in this SVG. -->
+<title id="svgtitle">Projects — portfólio de inteligência de dados</title>
+<desc id="svgdesc">Bahia 360: 417 municípios, API do IBGE e modelagem. Football Performance Hub: BI e visualização esportiva. Kirimurê: laboratório gamificado de ciência oceânica, equipe Oráqua. Monitora SEC: apoio à gestão pública. ARIX: soluções de tecnologia, BI e automação. Os valores descritos representam objetivos e potencial de aplicação, não impacto medido.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0C111F"/><stop offset=".60" stop-color="#0B1220"/><stop offset="1" stop-color="#081522"/>
+  </linearGradient>
+  <radialGradient id="violetGlow" cx="8%" cy="3%" r="80%">
+    <stop offset="0" stop-color="#5B32B2" stop-opacity=".34"/><stop offset="1" stop-color="#5B32B2" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="cyanGlow" cx="100%" cy="100%" r="80%">
+    <stop offset="0" stop-color="#087C9C" stop-opacity=".22"/><stop offset="1" stop-color="#087C9C" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#9475F5"/><stop offset=".55" stop-color="#5269A8"/><stop offset="1" stop-color="#3CBACC"/>
+  </linearGradient>
+  <linearGradient id="nameGradient" x1="0" y1="0" x2="1" y2=".1">
+    <stop offset="0" stop-color="#F3EEFF"/><stop offset=".44" stop-color="#C3A7FF"/><stop offset="1" stop-color="#56D9EE"/>
+  </linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#141C30"/><stop offset="1" stop-color="#0E1827"/>
+  </linearGradient>
+  <linearGradient id="bar" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#1E1736"/><stop offset=".52" stop-color="#121B2D"/><stop offset="1" stop-color="#101F2B"/>
+  </linearGradient>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r=".7" fill="#9FB6DB" opacity=".11"/>
+  </pattern>
+
+</defs>
+<rect x="1" y="1" width="998" height="822" rx="16" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.35"/>
+<rect x="2" y="2" width="996" height="820" rx="15" fill="url(#violetGlow)" stroke="none" stroke-width="1"/>
+<rect x="2" y="2" width="996" height="820" rx="15" fill="url(#cyanGlow)" stroke="none" stroke-width="1"/>
+<rect x="2" y="2" width="996" height="820" rx="15" fill="url(#grid)" stroke="none" stroke-width="1"/>
+<rect x="16" y="14" width="968" height="48" rx="10" fill="url(#bar)" stroke="#394767" stroke-width="1"/>
+<rect x="17" y="21" width="3" height="34" rx="1.5" fill="#BBA0FF" stroke="none" stroke-width="1"/>
+<text x="34" y="44" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="400" fill="#73829D" text-anchor="start">05</text>
+<text x="66" y="44" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="700" fill="#64E6AE" text-anchor="start">ana@github:~$</text>
+<text x="211" y="44" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="400" fill="#F3F6FF" text-anchor="start">ls projects/</text>
+<rect x="343.8125" y="29" width="8" height="19" rx="1.6" fill="#BBA0FF" opacity=".9"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.15s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.48;0.5;0.98;1"/></rect>
+<circle cx="876.4469" cy="38" r="3" fill="#65E4F5" stroke="none" stroke-width="1"/>
+<text x="969" y="43" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="400" fill="#9BA8C1" text-anchor="end" letter-spacing="0.9">PORTFÓLIO</text>
+<rect x="16" y="78" width="478" height="237" rx="12" fill="url(#card)" stroke="#32415A" stroke-width="1.2"/>
+<rect x="17" y="89" width="3" height="215" rx="1.5" fill="#65E4F5" stroke="none" stroke-width="1"/>
+<text x="33" y="103" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.7" font-weight="700" fill="#65E4F5" text-anchor="start" letter-spacing="0.25">DATA INTELLIGENCE / GOVTECH</text>
+<rect x="442" y="90" width="39" height="39" rx="8" fill="#19243A" stroke="#3A4965" stroke-width="1"/>
+<g transform="translate(448 96) scale(0.63)"><circle cx="21" cy="21" r="19" fill="none" stroke="#65E4F5" stroke-width="2"/>
+<ellipse cx="21" cy="21" rx="8" ry="19" fill="none" stroke="#65E4F5" stroke-width="1.7"/>
+<path d="M2 21h38M6 11h30M6 31h30" fill="none" stroke="#65E4F5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="33" y="139" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="23" font-weight="700" fill="#F3F6FF" text-anchor="start">Bahia 360</text>
+<text x="33" y="173" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#65E4F5" text-anchor="start">417 municípios</text>
+<text x="179.7812" y="173" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" fill="#9BA8C1" text-anchor="start">dimensão territorial</text>
+<text x="33" y="201" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="400" fill="#D6DCEC" text-anchor="start">Integração de dados públicos e indicadores estratégicos</text>
+<text x="33" y="222" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="400" fill="#D6DCEC" text-anchor="start">na frente de educação.</text>
+<text x="33" y="253" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#9BA8C1" text-anchor="start">Valor: Análise regional baseada em dados.</text>
+<line x1="33" y1="266" x2="477" y2="266" stroke="#2E3B53" stroke-width="1" stroke-linecap="round"/>
+<rect x="33" y="277" width="81" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="44" y="295.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.6" font-weight="400" fill="#65E4F5" text-anchor="start">API IBGE</text>
+<rect x="120" y="277" width="109" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="131" y="295.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.6" font-weight="400" fill="#65E4F5" text-anchor="start">Power Query</text>
+<rect x="235" y="277" width="81" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="246" y="295.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.6" font-weight="400" fill="#65E4F5" text-anchor="start">Power BI</text>
+<rect x="322" y="277" width="51" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="333" y="295.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.6" font-weight="400" fill="#65E4F5" text-anchor="start">DAX</text>
+<rect x="506" y="78" width="478" height="237" rx="12" fill="url(#card)" stroke="#32415A" stroke-width="1.2"/>
+<rect x="507" y="89" width="3" height="215" rx="1.5" fill="#BBA0FF" stroke="none" stroke-width="1"/>
+<text x="523" y="103" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.7" font-weight="700" fill="#BBA0FF" text-anchor="start" letter-spacing="0.25">SPORTS ANALYTICS</text>
+<rect x="932" y="90" width="39" height="39" rx="8" fill="#19243A" stroke="#3A4965" stroke-width="1"/>
+<g transform="translate(938 96) scale(0.63)"><rect x="2" y="5" width="38" height="32" rx="2" fill="none" stroke="#BBA0FF" stroke-width="2"/>
+<line x1="21" y1="5" x2="21" y2="37" stroke="#BBA0FF" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="21" cy="21" r="6" fill="none" stroke="#BBA0FF" stroke-width="1.5"/>
+<path d="M2 12h9v18H2M40 12h-9v18h9" fill="none" stroke="#BBA0FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="523" y="139" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="23" font-weight="700" fill="#F3F6FF" text-anchor="start">Football Performance Hub</text>
+<text x="523" y="173" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#BBA0FF" text-anchor="start">Performance esportiva</text>
+<text x="523" y="201" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="400" fill="#D6DCEC" text-anchor="start">Desempenho de clubes, indicadores e visuais analíticos</text>
+<text x="523" y="222" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="400" fill="#D6DCEC" text-anchor="start">personalizados.</text>
+<text x="523" y="253" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#9BA8C1" text-anchor="start">Valor: Leitura estratégica de performance.</text>
+<line x1="523" y1="266" x2="967" y2="266" stroke="#2E3B53" stroke-width="1" stroke-linecap="round"/>
+<rect x="523" y="277" width="81" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="534" y="295.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.6" font-weight="400" fill="#BBA0FF" text-anchor="start">Power BI</text>
+<rect x="610" y="277" width="51" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="621" y="295.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.6" font-weight="400" fill="#BBA0FF" text-anchor="start">DAX</text>
+<rect x="667" y="277" width="66" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="678" y="295.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.6" font-weight="400" fill="#BBA0FF" text-anchor="start">Deneb</text>
+<rect x="739" y="277" width="56" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="750" y="295.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.6" font-weight="400" fill="#BBA0FF" text-anchor="start">Vega</text>
+<rect x="16" y="327" width="478" height="237" rx="12" fill="url(#card)" stroke="#32415A" stroke-width="1.2"/>
+<rect x="17" y="338" width="3" height="215" rx="1.5" fill="#64E6AE" stroke="none" stroke-width="1"/>
+<text x="33" y="352" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.7" font-weight="700" fill="#64E6AE" text-anchor="start" letter-spacing="0.25">EDTECH / PROJETO EM EQUIPE</text>
+<rect x="442" y="339" width="39" height="39" rx="8" fill="#19243A" stroke="#3A4965" stroke-width="1"/>
+<g transform="translate(448 345) scale(0.63)"><path d="M2 12q5-8 10 0t10 0 10 0 10 0M2 22q5-8 10 0t10 0 10 0 10 0M2 32q5-8 10 0t10 0 10 0 10 0" fill="none" stroke="#64E6AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="33" y="388" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="23" font-weight="700" fill="#F3F6FF" text-anchor="start">Kirimurê</text>
+<text x="33" y="422" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#64E6AE" text-anchor="start">Ciência oceânica</text>
+<text x="33" y="450" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="400" fill="#D6DCEC" text-anchor="start">Laboratório virtual gamificado desenvolvido pela equipe</text>
+<text x="33" y="471" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="400" fill="#D6DCEC" text-anchor="start">Oráqua.</text>
+<text x="33" y="502" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#9BA8C1" text-anchor="start">Valor: Apoio analítico à solução educacional.</text>
+<line x1="33" y1="515" x2="477" y2="515" stroke="#2E3B53" stroke-width="1" stroke-linecap="round"/>
+<rect x="33" y="526" width="81" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="44" y="544.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.6" font-weight="400" fill="#64E6AE" text-anchor="start">Power BI</text>
+<rect x="120" y="526" width="156" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="131" y="544.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.6" font-weight="400" fill="#64E6AE" text-anchor="start">Dados educacionais</text>
+<rect x="506" y="327" width="478" height="237" rx="12" fill="url(#card)" stroke="#32415A" stroke-width="1.2"/>
+<rect x="507" y="338" width="3" height="215" rx="1.5" fill="#65E4F5" stroke="none" stroke-width="1"/>
+<text x="523" y="352" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.7" font-weight="700" fill="#65E4F5" text-anchor="start" letter-spacing="0.25">PUBLIC MANAGEMENT</text>
+<rect x="932" y="339" width="39" height="39" rx="8" fill="#19243A" stroke="#3A4965" stroke-width="1"/>
+<g transform="translate(938 345) scale(0.63)"><rect x="3" y="6" width="37" height="30" rx="4" fill="none" stroke="#65E4F5" stroke-width="2"/>
+<path d="M10 15l7 6-7 6M22 27h10" fill="none" stroke="#65E4F5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="523" y="388" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="23" font-weight="700" fill="#F3F6FF" text-anchor="start">Monitora SEC</text>
+<text x="523" y="422" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#65E4F5" text-anchor="start">Gestão governamental</text>
+<text x="523" y="450" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="400" fill="#D6DCEC" text-anchor="start">Soluções de apoio ao acompanhamento e organização de</text>
+<text x="523" y="471" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16.5" font-weight="400" fill="#D6DCEC" text-anchor="start">informações.</text>
+<text x="523" y="502" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#9BA8C1" text-anchor="start">Valor: Rastreabilidade e qualificação de dados.</text>
+<line x1="523" y1="515" x2="967" y2="515" stroke="#2E3B53" stroke-width="1" stroke-linecap="round"/>
+<rect x="523" y="526" width="100" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="534" y="544.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.6" font-weight="400" fill="#65E4F5" text-anchor="start">Apps Script</text>
+<rect x="629" y="526" width="93" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="640" y="544.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.6" font-weight="400" fill="#65E4F5" text-anchor="start">JavaScript</text>
+<rect x="728" y="526" width="35" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="739" y="544.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="13.6" font-weight="400" fill="#65E4F5" text-anchor="start">BI</text>
+<rect x="16" y="576" width="968" height="207" rx="12" fill="url(#card)" stroke="#32415A" stroke-width="1.2"/>
+<rect x="17" y="587" width="3" height="185" rx="1.5" fill="#BBA0FF" stroke="none" stroke-width="1"/>
+<text x="33" y="601" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.7" font-weight="700" fill="#BBA0FF" text-anchor="start" letter-spacing="0.25">BUSINESS INTELLIGENCE / AUTOMAÇÃO</text>
+<rect x="932" y="588" width="39" height="39" rx="8" fill="#19243A" stroke="#3A4965" stroke-width="1"/>
+<g transform="translate(938 594) scale(0.63)"><path d="M24 2 6 24h13l-2 16 19-24H23z" fill="none" stroke="#BBA0FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="33" y="637" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="23" font-weight="700" fill="#F3F6FF" text-anchor="start">ARIX</text>
+<text x="33" y="670" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="19" font-weight="700" fill="#BBA0FF" text-anchor="start">Tecnologia para negócios</text>
+<text x="33" y="698" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="400" fill="#D6DCEC" text-anchor="start">Soluções de dados, BI, integração e automação de processos para necessidades de negócio.</text>
+<text x="33" y="727" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="400" fill="#9BA8C1" text-anchor="start">Valor: Informação organizada e decisões estratégicas.</text>
+<rect x="33" y="743" width="81" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="44" y="761.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.2" font-weight="400" fill="#BBA0FF" text-anchor="start">Power BI</text>
+<rect x="121" y="743" width="69" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="132" y="761.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.2" font-weight="400" fill="#BBA0FF" text-anchor="start">Python</text>
+<rect x="197" y="743" width="50" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="208" y="761.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.2" font-weight="400" fill="#BBA0FF" text-anchor="start">SQL</text>
+<rect x="254" y="743" width="48" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="265" y="761.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.2" font-weight="400" fill="#BBA0FF" text-anchor="start">ETL</text>
+<rect x="309" y="743" width="52" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="320" y="761.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.2" font-weight="400" fill="#BBA0FF" text-anchor="start">APIs</text>
+<rect x="368" y="743" width="98" height="27" rx="6" fill="#141E31" stroke="#354461" stroke-width="1"/><text x="379" y="761.7" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="14.2" font-weight="400" fill="#BBA0FF" text-anchor="start">Automação</text>
+<text x="23" y="807" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="400" fill="#73829D" text-anchor="start">PROJETOS EM DIFERENTES ESTÁGIOS · VALOR PRETENDIDO, NÃO IMPACTO QUANTIFICADO</text>
+</svg>
