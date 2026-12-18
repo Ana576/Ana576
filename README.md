@@ -1,157 +1,61 @@
-
 <div align="center">
 
-# ANA VITÓRIA RODRIGUES
+<img src="./profile-hero.gif" width="100%" alt="Ana Vitória Rodrigues — Analista de BI Pleno, engenharia de dados, analytics e automação. Microsoft Certified PL-300. Salvador, Brasil."/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=D4AF37&center=true&vCenter=true&width=750&lines=Business+Intelligence+Analyst;Data+Analytics+%7C+Data+Engineering;Microsoft+Certified+PL-300;Transformando+dados+em+decis%C3%B5es" alt="Business Intelligence e Data Analytics"/>
-
-**Business Intelligence · Data Engineering · Analytics**
-
-Salvador, Bahia — Brasil
-
-<a href="https://www.linkedin.com/in/anarodriguespbi/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<img src="https://img.shields.io/badge/MICROSOFT_CERTIFIED-PL--300-D4AF37?style=for-the-badge&logo=microsoft&logoColor=white"/>
-<img src="https://img.shields.io/badge/ARIX-CONSULTORIA-101820?style=for-the-badge"/>
+**[LinkedIn](https://www.linkedin.com/in/anarodriguespbi/) · [Repositórios públicos](https://github.com/Ana576?tab=repositories)**
 
 </div>
 
----
+<img src="./profile-expertise.png" width="100%" alt="Atuação em planejamento e gestão na SEC/BA; engenharia de dados, Business Intelligence, modelagem e qualidade de dados, automação de processos."/>
 
-## `ana@data:~$ whoami`
+<img src="./profile-pipeline.png" width="100%" alt="Arquitetura analítica: ingestão de fontes, ETL, modelagem dimensional, análise com DAX e indicadores, entrega em dashboards Power BI."/>
 
-Sou **Analista de Business Intelligence Pleno**, formada em Big Data e Inteligência Analítica, com certificação Microsoft PL-300.
+<img src="./profile-projects.png" width="100%" alt="Portfólio: Bahia 360, Bahia Performance Hub, Brasileirão Analytics, ARIX Football Performance Hub, Kirimurê e Sesinho Saúde 360."/>
 
-Atuo no desenvolvimento de soluções de inteligência de dados, desde a integração e transformação de informações até a construção de dashboards executivos e indicadores estratégicos.
+<img src="./profile-recognition.png" width="100%" alt="Microsoft PL-300 Power BI Data Analyst Associate; primeiro lugar no Ocean Hackathon Salvador, equipe Oráqua; finalista internacional em Brest, França."/>
 
-Minha experiência conecta tecnologia, gestão pública, inteligência de negócios e análise de performance esportiva.
+<details>
+<summary><strong>Explorar minha trajetória, competências e projetos</strong></summary>
 
-| Área | Atuação |
+### Sobre mim
+
+Sou formada em Big Data e Inteligência Analítica, certificada pela Microsoft (PL-300) e atuo como analista de BI. Minha experiência reúne análise de dados, gestão pública, integração de informações e criação de soluções analíticas para a tomada de decisão.
+
+Na Assessoria de Planejamento e Gestão da Secretaria da Educação do Estado da Bahia, trabalho com monitoramento de ações governamentais, qualificação de informações, consolidação de indicadores e suporte à gestão estratégica.
+
+### Competências técnicas
+
+- **Business Intelligence:** Power BI, Power BI Service, DAX, Power Query, Deneb e Vega.
+- **Engenharia de dados:** SQL, Python, ETL, integração de APIs, modelagem dimensional.
+- **Automação:** Excel avançado, VBA, integração de sistemas e automação de processos.
+- **Inteligência analítica:** indicadores, KPIs, visualização, storytelling e qualidade de dados.
+
+### Projetos e casos de portfólio
+
+| Projeto | Escopo e trabalho técnico |
 |---|---|
-| Engenharia de Dados | ETL, integração de APIs e qualidade de dados |
-| Business Intelligence | Dashboards, DAX, Power Query e KPIs |
-| Modelagem | Modelagem dimensional e estruturação analítica |
-| Automação | Python, SQL, Excel e VBA |
-| Gestão Pública | Monitoramento e inteligência estratégica |
-| Sports Analytics | Inteligência de performance esportiva |
+| Bahia 360 | Estruturação de dimensão territorial dos 417 municípios da Bahia, integração de fontes públicas, tratamento geográfico e modelagem de indicadores educacionais. |
+| Bahia Performance Hub | Visualização de desempenho futebolístico, indicadores analíticos e visuais personalizados com Power BI, DAX e Deneb. |
+| Brasileirão Analytics | Scripts de tratamento e estruturação de uma base de 380 partidas e 20 clubes. |
+| ARIX Football Performance Hub | Projeto em desenvolvimento de inteligência analítica para o futebol. |
+| Kirimurê | Projeto colaborativo da equipe Oráqua, laboratório virtual gamificado de ciência oceânica; vencedor da etapa Salvador e finalista internacional do Ocean Hackathon 2026. |
+| Sesinho Saúde 360 | Protótipo de automação de acolhimento digital com FastAPI, n8n e integração com WhatsApp. |
 
----
+Os casos estão em diferentes estágios de desenvolvimento e documentação. A disponibilidade de código e demonstrações depende de publicação e autorização. Projetos institucionais são apresentados sem divulgar dados internos.
 
-## `ana@data:~$ data_pipeline`
+### Formação e reconhecimento
 
-```text
-  FONTES DE DADOS
-  APIs | Excel | CSV | Bases Públicas
-                 |
-                 v
-  ENGENHARIA E TRANSFORMAÇÃO
-  ETL | Python | SQL | Power Query
-                 |
-                 v
-  MODELAGEM DIMENSIONAL
-  Tabelas Fato | Dimensões
-                 |
-                 v
-  CAMADA ANALÍTICA
-  DAX | Indicadores | KPIs
-                 |
-                 v
-  INTELIGÊNCIA ESTRATÉGICA
-  Power BI | Data Storytelling
-```
+- Big Data e Inteligência Analítica — Universidade Anhembi Morumbi.
+- Microsoft Certified: Power BI Data Analyst Associate (PL-300).
+- 1º lugar no Ocean Hackathon Salvador 2026 — equipe Oráqua.
+- Finalista internacional do Ocean Hackathon 2026 — Brest, França — equipe Oráqua.
 
----
-
-## `ana@data:~$ technical_stack`
-
-### Business Intelligence
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-101820?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge)
-![Deneb](https://img.shields.io/badge/Deneb-Vega-D4AF37?style=for-the-badge)
-
-### Engenharia e Análise de Dados
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL-007F86?style=for-the-badge)
-![API](https://img.shields.io/badge/API-Integration-101820?style=for-the-badge)
-
-### Automação e Desenvolvimento
-
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![VBA](https://img.shields.io/badge/VBA-185ABD?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## `ana@data:~$ projects`
-
-### Bahia 360 — Data Intelligence
-
-Projeto autoral de inteligência territorial, integrando dados públicos e indicadores educacionais dos 417 municípios da Bahia.
-
-**Tecnologias:** Power BI, Power Query, API IBGE, DAX e modelagem dimensional.
-
-### Bahia Performance Hub
-
-Projeto de Sports Analytics direcionado à análise de desempenho esportivo e à visualização estratégica de indicadores de futebol.
-
-**Tecnologias:** Power BI, DAX, Deneb e Vega.
-
-### ARIX Football Performance Hub
-
-Projeto em desenvolvimento voltado à construção de soluções analíticas para o mercado esportivo, conectando engenharia de dados, indicadores de performance e inteligência executiva.
-
-### Brasileirão Analytics
-
-Estruturação e tratamento de dados de competições esportivas para análises comparativas de clubes e desempenho.
-
-**Tecnologias:** Python, ETL e Power BI.
-
-### Kirimurê — Ocean Hackathon
-
-Projeto colaborativo de laboratório virtual gamificado de ciência oceânica, desenvolvido pela equipe Oráqua.
-
-### Sesinho Saúde 360
-
-Protótipo de solução de automação para acolhimento e pré-anamnese digital.
-
-**Tecnologias:** Python, FastAPI, n8n e integração com WhatsApp.
-
----
-
-## `ana@data:~$ experience`
-
-**Secretaria da Educação do Estado da Bahia**
-
-Assessoria de Planejamento e Gestão — APG
-
-- Monitoramento de políticas públicas e ações governamentais.
-- Qualificação e consolidação de informações estratégicas.
-- Análise e acompanhamento de indicadores.
-- Desenvolvimento de soluções de Business Intelligence.
-- Automação de processos e apoio à tomada de decisão.
-
----
-
-## `ana@data:~$ achievements`
-
-| Conquista | Instituição / Evento |
-|---|---|
-| Microsoft Certified PL-300 | Power BI Data Analyst Associate |
-| 1º lugar | Ocean Hackathon Salvador 2026 — Equipe Oráqua |
-| Finalista internacional | Ocean Hackathon — Brest, França |
-| Formação em Big Data e Inteligência Analítica | Universidade Anhembi Morumbi |
-
----
+</details>
 
 <div align="center">
 
-### Dados confiáveis. Análises relevantes. Decisões melhores.
+**Dados confiáveis. Análises relevantes. Decisões melhores.**
 
-**ANA RODRIGUES | DATA INTELLIGENCE**
+[Ver meus repositórios](https://github.com/Ana576?tab=repositories)
 
 </div>
